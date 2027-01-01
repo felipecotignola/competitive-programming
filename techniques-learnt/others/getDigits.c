@@ -20,6 +20,10 @@ int getFirstDigit(int x,int power){
 	return x/power;
 }
 
+int getLastDigit(int x){
+	return x%10;
+}
+
 int removeFirstDigit(int x,int power){
 	return x%power;
 }
